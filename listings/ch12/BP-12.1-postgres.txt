@@ -1,0 +1,24 @@
+| BP-12.1 — The My Weird Prompts Blueprint
+| Chapter 12
+|
+| Excerpted from: pipeline/database/postgres.py
+| System snapshot: 2026-08-10
+|
+| This is the excerpt exactly as printed in the book, reformatted to fit
+| a 76-column measure. Elisions are marked '...'. It is not the complete
+| file, and it is not runnable on its own.
+
+INSERT INTO episodes (
+    slug, title, description, excerpt, pub_date, hero_image,
+    podcast_audio_url, podcast_duration, tags, category,
+    subcategory, ai_generated, transcript, prompt, prompt_summary,
+    prompt_transcript, prompt_redacted, context, response,
+    show_notes, pipeline_version, tts_engine, tts_model,
+    episode_number, og_image, instagram_image, llm_model,
+    prompt_version, transcript_url, pdf_url, peaks_url,
+    chapters_url, season, embedding, characters, episode_type,
+    series_id, generation_time_seconds, tts_time_seconds,
+    tts_cost_usd, total_compute_cost_usd, llm_cost_usd, gpu_type,
+    tts_workers, segments_count, script_word_count, prompt_source,
+    short_code
+-- ... 48 placeholders follow, one of them cast %s::vector

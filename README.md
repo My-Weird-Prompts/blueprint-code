@@ -33,7 +33,7 @@ listing changes in the book, it changes here on the next export.
 
 ## Contents
 
-30 listings across 3 chapters.
+77 listings across 17 chapters.
 
 ## Licence and credit
 
