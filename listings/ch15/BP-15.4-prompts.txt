@@ -1,0 +1,19 @@
+| BP-15.4 — The My Weird Prompts Blueprint
+| Chapter 15
+|
+| Excerpted from: pipeline/config/prompts.py
+| System snapshot: 2026-08-10
+|
+| This is the excerpt exactly as printed in the book, reformatted to fit
+| a 76-column measure. Elisions are marked '...'. It is not the complete
+| file, and it is not runnable on its own.
+
+- **Figurative shorthand is encouraged, not capped.** A single
+compressed image that names a thing's essence does work that
+paragraphs can't. The moves: the "X of Y" construction (naming
+something as the definitive example of a category), the
+brand-as-genre joke, comparing a thing to an unexpected but exact
+counterpart, the deadpan acknowledgment of inherent absurdity.
+[...] Each image must be built from the specifics of the topic at
+hand — it should belong to this subject and no other, generated
+fresh rather than reached for.
